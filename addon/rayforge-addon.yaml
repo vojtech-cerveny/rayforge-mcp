@@ -1,7 +1,7 @@
 name: mcp_bridge
 display_name: "MCP Bridge"
-description: "Local socket server that lets an MCP client edit the open document"
-version: "0.1.0"
+description: "Local socket server that lets an MCP client edit the open document and machine setup"
+version: "0.2.0"
 api_version: 21
 author:
   name: "Vojtech Cerveny"
