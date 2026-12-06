@@ -27,6 +27,7 @@ from rayforge.core.vectorization_spec import (
 from rayforge.core.layer import Layer
 from rayforge.core.workpiece import WorkPiece
 
+from .machine_handlers import MachineHandlers
 from .preview import snapshot_widget_png
 
 MAIN_THREAD_TIMEOUT = 60.0
@@ -128,6 +129,7 @@ class Handlers:
             "undo": self.undo,
             "redo": self.redo,
         }
+        self._methods.update(MachineHandlers(main_window, on_main).methods())
 
     def dispatch(self, method: str, params: dict[str, Any]) -> Any:
         handler = self._methods.get(method)
